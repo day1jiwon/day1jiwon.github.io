@@ -76,3 +76,5 @@ html[lang=ko] main{word-break:keep-all;overflow-wrap:anywhere}
 .more{display:inline-block;margin-top:12px}
 @media(max-width:720px){.chapter{grid-template-columns:1fr}.cinema{padding-block:48px 36px}.match-stage{max-width:550px}}
 @media(prefers-reduced-motion:reduce){.arena-art img{animation:none}}
+
+.founder-film{display:block;width:min(100%,22rem);aspect-ratio:9/16;justify-self:center;background:#121212;object-fit:contain;border-radius:12px}
