@@ -56,3 +56,14 @@ blockquote{font-size:clamp(1.85rem,3.3vw,3.8rem);line-height:1.25;letter-spacing
 @media(max-width:680px){.mast{height:64px}.wordmark{gap:7px;font-size:.88rem}.wordmark img{width:30px;height:30px}.mast nav{gap:12px}.mast nav a{font-size:.875rem}.opening{align-items:flex-end;min-height:clamp(500px,78svh,740px);padding-bottom:66px}.scene{width:100%;height:88%;object-position:center 35%}.opening:before{background:linear-gradient(0deg,#101110 6%,rgba(16,17,16,.85) 27%,transparent 85%)}.opening-copy p{margin:14px 0 18px}.release{left:var(--pad);right:auto}.memo,.screening,.last{grid-template-columns:1fr}.screening video{height:auto;width:min(100%,360px)}.last img{max-width:380px}.colophon{grid-template-columns:1fr 1fr;gap:26px}.foot-brand{grid-column:1/-1}}
 @media(max-width:360px){.mast{padding-inline:12px}.mast nav{gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before{animation:none!important;transition:none!important}}
+
+.duel-opening{display:grid;position:relative;isolation:isolate;background:#101110;color:var(--paper);min-height:min(84svh,920px);align-items:end;padding:clamp(58px,7vw,108px) var(--pad)}
+.duel-photo{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.duel-photo img{height:100%;width:80%;margin-left:20%;object-fit:cover;object-position:50% 43%;filter:saturate(.68);animation:focus-in 1.6s both}
+.duel-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101110 6%,#101110df 32%,transparent 77%),linear-gradient(0deg,#101110cc,transparent 48%)}
+.duel-copy{max-width:43rem;animation:enter .8s both}.duel-copy p{max-width:31ch;font-size:clamp(18px,1.6vw,25px);line-height:1.55;margin:24px 0}.platforms{margin-top:22px;font-size:.9rem;color:#d8d7d4}
+.workout-story,.shared-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(36px,7vw,120px);padding:clamp(64px,9vw,150px) var(--pad)}
+.workout-story h2,.shared-story h2{font-size:clamp(3rem,6.5vw,7.3rem);line-height:1.04;letter-spacing:-.068em}
+.workout-story p,.shared-story p{max-width:30em;font-size:clamp(1.06rem,1.5vw,1.32rem);line-height:1.75;margin-top:24px}
+.workout-story video{width:100%;display:block;aspect-ratio:580/490;background:#111}.shared-story{background:#080909;color:#f6f4ee}.shared-story img{width:100%;display:block}
+@media(max-width:680px){.duel-opening{min-height:78svh}.duel-photo img{width:100%;margin:0}.duel-photo:after{background:linear-gradient(0deg,#101110 0%,#101110e6 21%,#10111010 83%)}.workout-story,.shared-story{grid-template-columns:1fr}.shared-story img{order:2}.duel-copy p{font-size:18px}}
