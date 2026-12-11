@@ -282,3 +282,19 @@ video{object-fit:contain}
  .storyline .road-copy{order:-1}
  .scene-copy>p:not(.kicker){line-height:1.65}
 }
+
+/* Real app characters, motion-film stills, and an unfolding training story. */
+.icon-world .hero-art img{object-fit:contain;object-position:75% center}
+.icon-world .hero-art::after{background:linear-gradient(0deg,#080808 3%,#08080883 27%,transparent 58%),linear-gradient(90deg,#080808 4%,#08080883 28%,transparent 67%)}
+.character-cut .chapter-film{width:min(100%,430px);min-width:0;margin-inline:auto;overflow:hidden;border:1px solid #3a3b32;background:#0e0f0d;aspect-ratio:4/5}
+.character-cut .chapter-film img{width:100%;height:100%;object-fit:cover}
+.character-cut .road{background:radial-gradient(ellipse at 20% 70%,#1b1e14,transparent 62%)}
+.character-cut .road .road-copy{grid-column:2;grid-row:1}
+@media(max-width:680px){
+ .icon-world .hero-art{aspect-ratio:1.38}
+ .icon-world .hero-art img{object-position:center}
+ .icon-world .hero-art::after{background:linear-gradient(0deg,#0a0a09,transparent 34%)}
+ .icon-world .hero-copy{margin-top:-5px}
+ .character-cut .chapter-film{max-width:380px}
+ .character-cut .road .chapter-film{order:1}
+}
