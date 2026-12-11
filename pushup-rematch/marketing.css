@@ -1,0 +1,99 @@
+:root {
+  color-scheme: dark;
+  --bg: #131313;
+  --text: #f7f6f3;
+  --muted: #b9b8b4;
+  --light: #eeede8;
+  --ink: #171717;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+img { display: block; max-width: 100%; height: auto; }
+figure, p, h1, h2, h3 { margin: 0; }
+.wrap { width: min(1160px, calc(100% - 80px)); margin-inline: auto; }
+.skip { position: fixed; z-index: 2; inset: 12px auto auto 12px; padding: 12px; background: white; color: black; transform: translateY(-150%); }
+.skip:focus { transform: none; }
+.mast { border-bottom: 1px solid #303030; }
+.nav, .footer, nav, .brand, .actions { display: flex; align-items: center; }
+.nav, .footer { justify-content: space-between; gap: 18px; }
+.nav { min-height: 72px; }
+.brand { gap: 10px; font-weight: 730; white-space: nowrap; }
+.brand img { border-radius: 9px; }
+nav { gap: 24px; flex-wrap: wrap; color: var(--muted); font-size: .875rem; }
+nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.locale { color: var(--text); }
+.hero { display: grid; grid-template-columns: 1.03fr 1fr; align-items: center; gap: clamp(32px, 6vw, 95px); padding-block: 34px 54px; }
+.label { font-size: .875rem; font-weight: 700; color: var(--muted); }
+h1, h2, h3 { letter-spacing: -.045em; line-height: 1.08; }
+h1 { font-size: clamp(48px, 6.3vw, 98px); margin-top: 16px; }
+h2 { font-size: clamp(32px, 4.2vw, 58px); }
+.intro { margin-block: 24px 28px; max-width: 35ch; font-size: clamp(17px, 1.65vw, 21px); line-height: 1.62; color: var(--muted); word-break: keep-all; }
+.actions { flex-wrap: wrap; gap: 14px 22px; }
+.button { display: inline-flex; justify-content: space-between; align-items: center; gap: 16px; padding: 0 18px; min-height: 48px; border-radius: 10px; background: var(--text); color: var(--ink); font-size: .925rem; font-weight: 750; }
+.button:hover { background: #deddd8; }
+.text-link { font-size: .9rem; font-weight: 650; padding-block: 10px; }
+.hero-media { display: grid; justify-items: center; align-content: end; gap: 14px; padding: 26px 16px 15px; border-radius: 22px; background: radial-gradient(ellipse at 50% 42%, #454b41, #292b27 76%); border: 1px solid #464942; }
+.hero-media img { width: min(64%, 244px); border-radius: 23px; border: 3px solid #565752; box-shadow: 0 16px 28px #0008; }
+.hero-media figcaption { color: #dedfd8; font-size: .75rem; }
+.guide { background: var(--light); color: var(--ink); padding-block: 48px 55px; }
+.guide ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin: 28px 0 0; padding: 0; list-style: none; counter-reset: steps; }
+.guide li { border-top: 1px solid #b8b7b2; padding-top: 16px; counter-increment: steps; }
+.guide li::before { content: "0" counter(steps); display: block; margin-bottom: 13px; color: #555650; font-size: .85rem; font-variant-numeric: tabular-nums; }
+h3 { font-size: 1.45rem; }
+.guide p, .card p, .road p:not(.label), .closing p { margin-top: 10px; line-height: 1.65; word-break: keep-all; overflow-wrap: break-word; }
+.guide p { color: #444540; }
+.features { padding-block: 62px 56px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 25px; }
+.card { display: flex; flex-direction: column; border: 1px solid #373737; border-radius: 18px; background: #202020; overflow: hidden; }
+.card-copy { padding: 23px 20px 21px; flex: 1; }
+.card p { color: var(--muted); font-size: .94rem; }
+.card-media { background: #2a2a28; padding: 18px 14px; }
+.card-media img { width: min(100%, 155px); margin-inline: auto; border-radius: 13px; border: 1px solid #777; }
+.road { padding-bottom: 58px; }
+.road-panel { display: grid; grid-template-columns: 1fr .62fr; align-items: center; gap: 30px; padding: clamp(25px, 5.5vw, 70px); border-radius: 22px; background: var(--light); color: var(--ink); }
+.road-copy .label { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 12px; color: #3f443b; }
+.road-copy .label span { border: 1px solid #a6a89d; border-radius: 5px; padding: 3px 7px; font-size: .75rem; }
+.road h2 { margin-top: 14px; }
+.road p:not(.label) { max-width: 43ch; color: #3f413c; margin-top: 16px; }
+.road small { display: block; max-width: 55ch; margin-top: 15px; color: #50524b; line-height: 1.6; word-break: keep-all; }
+.road-media img { width: min(100%, 200px); margin-inline: auto; border-radius: 16px; }
+.closing { text-align: center; padding-block: 52px 56px; background: #222; }
+.closing p { color: var(--muted); margin-bottom: 20px; }
+.footer { flex-wrap: wrap; padding-block: 25px; }
+.footer small { display: block; margin-top: 9px; color: var(--muted); }
+@media (max-width: 840px) {
+  .wrap { width: calc(100% - 44px); }
+  .hero { gap: 26px; }
+  .card-copy { padding-inline: 15px; }
+}
+@media (max-width: 640px) {
+  .wrap { width: calc(100% - 36px); }
+  .nav { min-height: 61px; gap: 8px; }
+  .nav .brand { font-size: .85rem; gap: 7px; }
+  .nav .brand img { width: 28px; }
+  .nav nav { gap: 11px; font-size: .75rem; }
+  .feature-link { display: none; }
+  .hero { grid-template-columns: 1fr; gap: 24px; padding-block: 30px; }
+  h1 { font-size: clamp(38px, 11vw, 59px); margin-top: 10px; }
+  .intro { margin-block: 15px 18px; }
+  .hero-media { padding-top: 19px; }
+  .hero-media img { width: min(60%, 180px); }
+  .guide { padding-block: 32px; }
+  .guide ol { grid-template-columns: 1fr; gap: 16px; margin-top: 20px; }
+  .guide li { display: grid; grid-template-columns: 26px 1fr; column-gap: 8px; }
+  .guide li::before { margin: 3px 0 0; }
+  .guide p { grid-column: 2; margin-top: 5px; }
+  .features { padding-block: 34px; }
+  .cards { grid-template-columns: 1fr; gap: 12px; margin-top: 18px; }
+  .card { flex-direction: row; }
+  .card-copy { min-width: 0; align-self: center; }
+  .card-media { width: 37%; flex: 0 0 37%; padding: 10px; display: grid; align-items: center; }
+  .road { padding-bottom: 36px; }
+  .road-panel { grid-template-columns: 1fr; }
+  .road-media img { width: min(62%, 180px); }
+  .closing { padding-block: 34px; }
+  .footer nav { gap: 10px 17px; }
+}
