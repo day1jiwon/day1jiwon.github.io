@@ -10,7 +10,7 @@ const score = document.querySelector('.broadcast[data-reversal]');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 if (score && 'IntersectionObserver' in window) {
   const finalScore = () => {
-    score.querySelector('.today-score').textContent = '19';
+    score.querySelector('.today-score').textContent = '9';
     score.querySelector('.broadcast-caption').textContent = score.dataset.reversal;
     if (!reduceMotion.matches) score.classList.add('is-ahead');
   };
