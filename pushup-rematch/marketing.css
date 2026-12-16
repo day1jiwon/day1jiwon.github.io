@@ -96,3 +96,10 @@ p{font-size:16px;margin:18px 0}
 footer{flex-direction:column}
 footer nav{gap:14px;font-size:13px}
 }
+
+.actions{align-items:flex-start;flex-direction:column;gap:18px}
+.stores{display:flex;gap:12px;flex-wrap:wrap;max-width:100%}
+.stores .cta{justify-content:center;white-space:nowrap;font-size:15px;padding:16px 20px;gap:10px}
+.close .stores{justify-content:center}
+@media(max-width:960px){.actions{align-items:center}.stores{justify-content:center}}
+@media(max-width:560px){.stores{width:min(88vw,330px);margin-inline:auto;gap:10px}.stores .cta{width:100%;min-height:50px;box-sizing:border-box}.actions{gap:20px}}
