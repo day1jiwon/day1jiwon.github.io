@@ -15,9 +15,10 @@
 <meta property="og:url" content="https://day1jiwon.github.io/pushup-rematch/en/">
 <meta name="theme-color" content="#090a0d">
 <link rel="icon" href="/img/pushup-rematch/icon.webp">
-<link rel="stylesheet" href="/pushup-rematch/marketing.css?v=103a">
+<link rel="stylesheet" href="/pushup-rematch/marketing.css?v=103b">
 <meta property="og:image:alt" content="Pushup Rematch | One more rep than last time">
 <script defer src="/pushup-rematch/match.js?v=103a"></script>
+<script defer src="/pushup-rematch/collection.js?v=103b"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,18 +44,29 @@
 <li><h3>Race your past self</h3><p>Pick a saved set and start together. Audio commentary tells you who’s ahead while you keep your eyes on the floor.</p></li>
 <li id="highlight"><h3>Replay the finish</h3><p>Watch both sets to see where the lead changed. Share the moment as a highlight.</p></li></ol>
 </div></section>
-<section id="features" class="wrap">
-<div class="rewards"><div class="badges"><img loading="lazy" width="192" height="192" alt="" src="/img/pushup-rematch/v103/badge_first.png"><img loading="lazy" width="192" height="192" alt="" src="/img/pushup-rematch/v103/badge_developer.png"><img loading="lazy" width="192" height="192" alt="" src="/img/pushup-rematch/v103/badge_comeback.png"></div>
-<p id="highlights">Wear your earned titles in version 1.0.3.</p></div>
-<div><h2>Who’s next?</h2>
-<details id="friends" open><summary>Challenge a friend</summary><p>Send a link to your set. Your friend has seven days to take you on. In 1.0.3, you’ll also see their result in the app.</p></details><details id="developer"><summary>Beat the Developer</summary><p>Coming in 1.0.3. Take on the developer’s recorded set and earn a title if you win.</p></details><details id="app"><summary>Train by time or sets</summary><p>Race the clock for 30 seconds to two minutes, or set a rep target for each set. Save a new opponent for next time.</p></details>
-</div></section>
-<section id="road"><div class="wrap">
-<div><h2><span class="pro">PUSHUP REMATCH PRO &nbsp; / &nbsp; 1.0.3 PREVIEW</span>One set.<br>100 push-ups.</h2>
-<p>In 1.0.3, Pro starts with your first assessment.</p></div>
-<ul><li><h3>Road to 100</h3><p>Start with a baseline set and train toward 100 push-ups in one set. Each session lets you race the same set from your previous workout.</p></li>
-<li><h3>Progress</h3><p>Play two saved videos side by side. Compare reps in the first and last thirds to see how your pace held up.</p></li>
-<li id="log"><h3>Milestones</h3><p>Revisit your first win and personal bests by date. Get a monthly report to see how your training changed.</p></li></ul>
+<section class="showroom" id="features">
+<div class="wrap"><div class="edition">1.0.3 preview</div>
+<nav class="jump" aria-label="Explore features"><a href="#developer">Beat the developer</a><a href="#friends">Friends</a><a href="#highlights">Titles</a><a href="#ranks">Ranks</a><a href="#road">Road to 100</a><a href="#stats">Progress</a><a href="#log">Milestones</a></nav>
+<article id="developer" class="showcase">
+<div class="pitch"><strong>Beat the developer</strong><h2>15 in 30 seconds.<br>Can you beat it?</h2><p>Take on the person who built the app, even before you’ve recorded a set. Come back for a rematch when the developer posts a new score.</p></div>
+<div class="portrait"><img loading="lazy" src="/img/pushup-rematch/v103/play/developer-frame.jpg" alt="The developer doing a push-up"><div class="award"><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_developer.webp" alt=""><div><small>Win to earn</small><b>Beat the developer</b></div></div><small class="corner">Example match</small></div>
+</article>
+<article id="friends" class="showcase">
+<div class="pitch"><strong>Challenge a friend</strong><h2>You tonight.<br>A friend tomorrow.</h2><p>Send a link after your set. Your friend has seven days to take you on. See the result in the app and challenge them again.</p></div>
+<div class="score"><small>New result</small><div class="versus"><div>Brave Tiger<b>16</b></div><span>00:00</span><div>Me<b>15</b></div></div><small>Example match</small></div>
+</article>
+<article class="shelf" id="highlights">
+<div class="pitch"><strong>Titles</strong><h2>What title will<br>you wear?</h2><p>Pick a title to wear in your next match. Tap a badge to see how to earn it.</p></div>
+<div class="collection"><div class="medals"><button type="button" aria-label="One-rep comeback" aria-pressed="true" data-rule="Come from behind and win by one rep."><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_comeback.webp" alt=""></button><button type="button" aria-label="Beat the developer" aria-pressed="false" data-rule="Beat the developer and have your win verified."><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_developer.webp" alt=""></button><button type="button" aria-label="Sweet revenge" aria-pressed="false" data-rule="Beat a record you lost to before."><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_revenge.webp" alt=""></button><button type="button" aria-label="First rematch win" aria-pressed="false" data-rule="Win your first match against your past self."><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_first.webp" alt=""></button><button type="button" aria-label="Early bird" aria-pressed="false" data-rule="Play a match between 4 and 7 a.m."><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_early.webp" alt=""></button><button type="button" aria-label="Elite 72" aria-pressed="false" data-rule="Log at least 72 push-ups in two minutes."><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_elite.webp" alt=""></button><button type="button" aria-label="10 straight rematch wins" aria-pressed="false" data-rule="Beat your past self ten times in a row."><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_streak.webp" alt=""></button><button type="button" aria-label="Road to 100 finisher" aria-pressed="false" data-rule="Complete 100 reps in one set in Road to 100."><img loading="lazy" src="/img/pushup-rematch/v103/play/badge_road.webp" alt=""></button></div><div class="explain" aria-live="polite"><h3>One-rep comeback</h3><p>Come from behind and win by one rep.</p></div></div></article>
+<article id="ranks" class="showcase">
+<div class="pitch"><strong>30-second ranks</strong><h2>How close<br>are you to Gold?</h2><p>Your best 30-second training set determines your rank. Move the slider to see how many reps you need for the next one.</p></div>
+<div class="ladder"><div class="current"><img loading="lazy" src="/img/pushup-rematch/v103/play/silver.svg" alt=""><div><output for="reps">15 reps</output><b>Silver</b></div></div>
+<input id="reps" type="range" min="1" max="50" value="15" aria-label="Example push-ups in 30 seconds">
+<p id="nextRank" aria-live="polite">3 reps to Gold</p>
+<div class="tiers"><div data-min="1" data-name="Bronze"><img loading="lazy" src="/img/pushup-rematch/v103/play/bronze.svg" alt="Bronze">1+</div><div data-min="10" data-name="Silver"><img loading="lazy" src="/img/pushup-rematch/v103/play/silver.svg" alt="Silver">10+</div><div data-min="18" data-name="Gold"><img loading="lazy" src="/img/pushup-rematch/v103/play/gold.svg" alt="Gold">18+</div><div data-min="26" data-name="Platinum"><img loading="lazy" src="/img/pushup-rematch/v103/play/platinum.svg" alt="Platinum">26+</div><div data-min="34" data-name="Diamond"><img loading="lazy" src="/img/pushup-rematch/v103/play/diamond.svg" alt="Diamond">34+</div><div data-min="42" data-name="Champion"><img loading="lazy" src="/img/pushup-rematch/v103/play/champion.svg" alt="Champion">42+</div></div></div></article></div></section><section class="training" id="road"><div class="wrap"><div class="edition">PUSHUP REMATCH PRO &nbsp; / &nbsp; 1.0.3 preview</div>
+<article class="showcase"><div class="pitch"><strong>Road to 100</strong><h2>One set of 100.<br>Where do you start?</h2><p>Your first test sets your rep targets. Next time, train alongside the recording of each matching set. Pro is required from the first test.</p></div><figure class="device"><img loading="lazy" src="/img/pushup-rematch/v103/play/road-en.webp" alt="Your previous set and today’s five targets"><figcaption>Sample workout data</figcaption></figure></article>
+<article class="showcase" id="stats"><div class="pitch"><strong>Progress</strong><h2>From 15 to 16.<br>Where did you gain?</h2><p>Compare weekly bests over four weeks. Play two sets side by side and see how your pace changed from start to finish.</p></div><figure class="device"><img loading="lazy" src="/img/pushup-rematch/v103/play/growth-en.webp" alt="Weekly bests for 30-second sets"><figcaption>Sample workout data</figcaption></figure></article>
+<article class="showcase" id="log"><div class="pitch"><strong>Milestones</strong><h2>Remember your<br>first win?</h2><p>Revisit the days you won your first match or set a new best. See the whole month in your monthly report.</p></div><figure class="device"><img loading="lazy" src="/img/pushup-rematch/v103/play/journal-en.webp" alt="Personal bests and first workout by date"><figcaption>Sample workout data</figcaption></figure></article>
 </div></section>
 <section id="story" class="closing wrap"><img id="fade" src="/img/pushup-rematch/icon.webp" width="90" height="90" alt=""><h2>Ready for your first set?</h2><p>Start without an account.</p><div class="downloads"><a class="button" href="https://apps.apple.com/app/id6841855235" aria-label="Download on the App Store">App Store<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="button" href="https://play.google.com/store/apps/details?id=com.day1day.day1push" aria-label="Get it on Google Play">Google Play<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></section>
 </main>
