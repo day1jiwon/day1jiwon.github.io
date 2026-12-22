@@ -179,3 +179,4 @@ small,.footer nav{color:var(--muted)}
  .nav nav{gap:8px}
 }
 @media(max-width:360px){.nav nav a.pro-link{display:none}}
+.hero-copy .store-version{margin:12px 0 0;font-size:.9rem;line-height:1.5;color:var(--muted)}.closing p{text-wrap:balance}
