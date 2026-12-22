@@ -129,7 +129,6 @@ small,.footer nav{color:var(--muted)}
 .ladder input{display:block;width:100%;margin:16px 0 0;min-height:48px;accent-color:var(--ice);cursor:pointer}
 .tiers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3%;margin-top:24px;font:900 1.32rem/1 Barlow}
 .tiers img{display:block;width:94%;max-width:68px;margin:0 auto 10px}
-#road{background:#113bcf}
 .training .pitch p{color:#f1f5ff}
 .device{width:min(100%,330px);justify-self:center}
 .device img{display:block;width:100%;border-radius:22px;box-shadow:0 20px 50px #05145c44}
@@ -152,3 +151,31 @@ small,.footer nav{color:var(--muted)}
 .jump a{font-weight:800;line-height:1.3}
 .showroom .edition{color:var(--ice)}
 @media(max-width:760px){.jump{gap:0 16px;font-size:.96rem}.jump+article{padding-top:28px}}
+
+/* 1.0.3 Pro 미리보기 */
+.pro{background:#000;scroll-margin-top:12px}
+.pro .wrap{display:grid;grid-template-columns:1.12fr 1fr;gap:6%;align-items:center;padding-block:clamp(52px,6vw,92px)}
+.pro-intro{text-align:center}
+.pro-name{font:900 clamp(24px,2.2vw,32px)/1 Barlow,sans-serif;transform:skewX(-10deg)}
+.pro img{display:block;width:100%;height:auto;mask-image:linear-gradient(transparent,#000 12% 69%,transparent)}
+.pro h2{font-size:clamp(2rem,3.5vw,3.25rem);position:relative;margin-top:-4%}
+.pro em{color:var(--ice);font-style:normal;white-space:nowrap}
+.pro p{font-size:1.05rem;line-height:1.55;color:var(--muted);text-wrap:pretty}
+.pro-intro p{margin:20px auto 0;max-width:25em;text-wrap:balance}
+.pro-intro strong{display:block;color:#fff;margin-bottom:4px;font-size:.9rem}
+.pro ul{list-style:none;padding:0}
+.pro li{display:flex;gap:18px;padding:24px 0;scroll-margin-top:24px}
+.pro li+li{margin-top:0;border-top:1px solid #ffffff38}
+.pro svg{width:26px;flex:none;align-self:flex-start;stroke:var(--ice);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.pro h3{font-size:clamp(1.35rem,1.7vw,1.65rem);line-height:1.2;margin:0 0 8px}
+@media(max-width:840px){
+ .pro .wrap{display:block;max-width:560px;padding-bottom:34px}
+ .pro h2{font-size:clamp(1.72rem,7.4vw,2.6rem)}
+ .pro ul{margin-top:24px}
+ .pro li{padding:18px 0;gap:14px}
+ .pro p{font-size:1rem}
+ .pro svg{width:23px}
+ .nav nav a.pro-link{display:flex;justify-content:center;min-width:44px}
+ .nav nav{gap:8px}
+}
+@media(max-width:360px){.nav nav a.pro-link{display:none}}
