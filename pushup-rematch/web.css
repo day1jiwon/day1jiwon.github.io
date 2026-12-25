@@ -1,4 +1,4 @@
-.mast,.hero{background:#000}
+.mast,.hero{background:#070e1b}
 .mast{border-bottom:1px solid #242529}
 .nav{min-height:76px}
 .mast .brand,.footer .brand{transform:skew(-8deg);font-size:clamp(1.34rem,2vw,1.75rem);letter-spacing:-.012em}
@@ -30,7 +30,7 @@ html[lang=en] .hero h1{font-size:clamp(4rem,8.3vw,8rem)}
 .follow h2{font-size:clamp(1.85rem,3vw,2.8rem);margin:10px 0 16px}
 .follow small{font:900 1.25rem Barlow;letter-spacing:.05em;color:var(--ice)}
 .follow a{flex:none;font-weight:800;border:1px solid #606876;padding:12px 23px;border-radius:40px}
-.follow a:hover{background:white;color:#090a0d}
+.follow a:hover{background:white;color:#070e1b}
 .footer{gap:24px;flex-wrap:wrap}
 .footer>div>a:last-child{color:#b8bbc3;display:inline-flex;min-height:44px;align-items:center;font-size:.9rem}
 .reading{width:min(88%,800px);margin:clamp(38px,6vw,85px) auto 100px}
@@ -81,3 +81,7 @@ html[lang=en] .hero h1{font-size:clamp(3.7rem,14vw,6rem)}
 @media(max-width:375px){.hero .button{font-size:.93rem;padding:10px 11px}.hero .button svg{width:14px}}
 .reading .edition{display:block;font:500 .96rem/1.55 Pretendard,system-ui,sans-serif;color:var(--ice);margin-bottom:16px;text-transform:none}
 .reading details:target{border-color:var(--ice)}
+
+#ranking .pitch{order:0}#arenas .pitch{order:1}
+#film .device{margin-inline:auto}.device img{height:auto}#film figcaption{color:#484e59}
+@media(max-width:760px){#arenas .pitch{order:0}}
