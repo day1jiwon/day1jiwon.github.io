@@ -142,7 +142,7 @@ h2{font-size:clamp(34px,8.9vw,50px)}
 .duo,.programs{gap:34px;margin-top:25px}
 h3{margin:17px 0 9px;font-size:25px}
 .competition,.pro,.bio,.venues,.rank{padding-block:58px}
-.rank{padding-bottom:34px}.control{margin-top:25px}.gear img{max-width:285px;margin:-7% auto}.gear{order:-1}
+.rank{padding-bottom:34px}.control{margin-top:25px}.gear img{max-width:285px;margin:max(-7%,-18px) auto}.gear{order:-1}
 .bio>img{order:-1;aspect-ratio:1.6}
 .venues #ranking{order:-1}
 .filters{display:grid;grid-template-columns:1fr 1fr}
