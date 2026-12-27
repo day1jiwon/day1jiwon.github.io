@@ -12,7 +12,7 @@ function preview(){
   const next=bands[n+1];
   const gap=next?Number(next.dataset.goal)-reps:0;
   const rank=next?.querySelector("h3").textContent;
-  document.getElementById("nextRank").textContent=!next?(ko?"가장 높은 등급이에요.":"Top rank reached."):ko?rank+"까지 "+gap+"회":gap+(gap===1?" rep to ":" reps to ")+rank;
+  document.getElementById("nextRank").textContent=!next?(ko?"가장 높은 등급이에요":"Top rank reached"):ko?rank+"까지 "+gap+"회":gap+(gap===1?" rep to ":" reps to ")+rank;
 }
 range.addEventListener("input",preview);
 preview();

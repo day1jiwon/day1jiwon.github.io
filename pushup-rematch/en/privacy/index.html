@@ -7,14 +7,14 @@
 <meta name="description" content="Learn how Pushup Rematch handles videos, challenges and backups, and how to delete your account.">
 <link rel="canonical" href="https://day1jiwon.github.io/pushup-rematch/en/privacy/">
 <link rel="alternate" hreflang="ko" href="https://day1jiwon.github.io/pushup-rematch/privacy/">
-<link rel="icon" href="/img/pushup-rematch/rc15/icon.png">
-<link rel="apple-touch-icon" href="/img/pushup-rematch/rc15/icon.png">
+<link rel="icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
+<link rel="apple-touch-icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
 <link rel="stylesheet" href="/pushup-rematch/sport.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap nav">
-<a class="brand" href="/pushup-rematch/en/"><img src="/img/pushup-rematch/rc15/icon.png" width="42" height="42" alt=""><span>PUSHUP REMATCH</span></a>
+<a class="brand" href="/pushup-rematch/en/"><img src="/img/pushup-rematch/rc15/icon.png?v=2" width="42" height="42" alt=""><span>PUSHUP REMATCH</span></a>
 <nav aria-label="Main menu"><a href="/pushup-rematch/en/#features">Features</a><a href="/pushup-rematch/en/#pro">Pro</a><a href="/pushup-rematch/en/support/">Help</a><a class="locale" href="/pushup-rematch/privacy/" hreflang="ko">한국어</a></nav>
 </div></header>
 <main id="main" class="reading">
@@ -25,17 +25,17 @@
     <p>The following applies when you use these features in version 1.0.3.</p>
     <h3>Friends added by code</h3>
     <p>When you create a friend code, our Cloudflare service uses an installation identifier to issue a code and a player ID. People who enter your code can check your nickname and send a request. The service stores requests, friendships and blocks.</p>
-    <p>While a request is pending, both apps receive each player’s ID, nickname, emblem, rank, arena and featured title. A request alone does not grant access to either player’s match video, score, rep times or match record.</p>
+    <p>While a request is pending, both apps receive each player’s ID, nickname, emblem, rank, arena and featured achievement. A request alone does not grant access to either player’s match video, score, rep times or match record.</p>
     <p>When you choose a match video, we upload one silent 30-second clip with your score and rep times. Only you and accepted friends can view it. The other player’s clip is temporarily downloaded for a match and removed when you finish or cancel. Ask anyone else who appears in the clip before sharing it.</p>
     <p>Your match video stays available until you replace it or stop sharing. Deleting the local original or uninstalling the app alone does not remove the server copy. When you stop sharing in Friends, new access is revoked and the service removes the file. Copies already downloaded cannot be recalled immediately.</p>
     <p>After a match, the server processes both player IDs, match and clip IDs, scores, outcome and finish time. The new workout video stays on your device. We keep individual results for seven days. Wins, draws and losses count for as long as you are friends, whoever starts the match.</p>
     <p>Removing or blocking a friend clears the record between you on the server. Once you have a friend code, <strong>Settings → Delete friend data</strong> removes your code, friend list, requests, shared video and friend results from the server. Your local workouts, account backup, rankings and previous challenge links remain.</p>
     <h3>Developer matches and backup</h3>
     <p>When you race the developer, the server checks your score and outcome to determine whether you earned the title. It processes match and player IDs, the result and the time it arrived. Your video stays on your device. We periodically delete results older than seven days.</p>
-    <p>If you sign in, your alias, locally saved match history and opponent scores are eligible for backup. For the 3-Minute Push-Up Challenge, the backup includes the timing of counted reps, the number of no-reps, your longest streak and counts of beats spent resting or without motion detection.</p>
+    <p>When you sign in, backups can include your nickname, locally saved match results and opponent scores. We keep head-to-head totals for friends connected by code separate from account backups. For the 3-Minute Push-Up Challenge, the backup includes the timing of counted reps, the number of no-reps, your longest streak and counts of beats spent resting or without motion detection.</p>
     <h3>Rankings and visibility</h3>
     <p>Choosing “Record and join rankings” in the camera guide and saving your first completed 30-second workout enters you in the weekly rankings under an automatic nickname. Exploring alone does not enroll you. We keep your previous visibility choice. Each week starts at midnight on Monday, Korea time. The board uses workout finish times to group your best scores by week for 30, 60, 90 and 120 seconds.</p>
-    <p>Sharing your profile also shows your chosen nickname, emblem, level, rank, equipped arena, featured achievement, medals, training days, longest streak, title count and 30-second best.</p>
+    <p>Sharing your profile also shows your chosen nickname, emblem, level, rank, equipped arena, featured achievement, medals, training days, longest streak, achievement count and 30-second best.</p>
     <p>Lifetime rankings count reps and training days for workouts started after you join. Workouts started on the same local date on this device count as one day. This can differ from the total number of training days on your profile.</p>
     <p>The rankings service stores a hash of your installation identifier. With scores only, the app sends the week and best counts by duration. The server records the time it received them. Sharing a profile also sends finish times for your weekly bests.</p>
     <p>Lifetime rankings use a workout ID, type, duration, start time, local time offset and rep count. To avoid counting duplicates, the service stores hashes of each workout ID, start time and local date. Individual workout details are private. Rankings receive no videos or sign-in information.</p>
@@ -43,7 +43,7 @@
     <p>We keep weekly scores for the current and previous weeks. Lifetime entries remain while shared and are also deleted if you switch back to scores only. We keep the last request order for about a day longer to prevent delayed updates from republishing data.</p>
     <p>If you report another player's alias or score, we receive the reason you select, that player's public ID and their alias.</p>
     <h3>Progress backup</h3>
-    <p>If you sign in, the app can also back up your level, points, emblems, arenas, equipped items, earned titles and best 30-second score. If the app tells you that rewards stay on this device, they do not transfer to a new account. Sign in with the same account to restore backed-up progress. Deleting your account deletes this backup.</p>
+    <p>When you sign in, the app also automatically syncs your level, emblems, arenas, equipped items, achievements and best 30-second score. If the app tells you that rewards stay on this device, they do not transfer to a new account. Sign in with the same account to restore backed-up progress. Deleting your account deletes this backup.</p>
   </section>
   <section id="topic1"><h2>Camera and workout records</h2><p>Pushup Rematch uses your device camera to count push-ups. Movement analysis happens on your device. If you enable video saving, the app saves a workout recording. If you turn on sound recording and allow microphone access, the clip includes ambient audio. The app also stores workout dates, durations, rep counts, and rematch results. You can start a workout without creating an account.</p></section>
   <section id="topic2"><h2>Road to 100 and reminders</h2><p>Your Road to 100 assessment, set targets, schedule, and workout results are saved in the app. If you enable workout reminders, your device schedules them on the device. You can turn reminders off in Settings.</p></section>
@@ -78,7 +78,7 @@
     <p>Without the app, email Day1Day from the address linked to your account. Include your sign-in provider and request account deletion. Never send passwords or verification codes. After verification we delete your app account and server backup. An email address alone cannot identify a device’s rankings or friend data. See the backup section above for retention details.</p>
     <p><a href="mailto:day1jiwon@gmail.com?subject=Pushup%20Rematch%20account%20deletion">day1jiwon@gmail.com</a></p>
   </section></main>
-<footer class="wrap footer"><div><a class="brand" href="/pushup-rematch/en/"><img src="/img/pushup-rematch/rc15/icon.png" width="42" height="42" alt=""><span>PUSHUP REMATCH</span></a><a href="/">© Day1Day</a></div>
+<footer class="wrap footer"><div><a class="brand" href="/pushup-rematch/en/"><img src="/img/pushup-rematch/rc15/icon.png?v=2" width="42" height="42" alt=""><span>PUSHUP REMATCH</span></a><a href="/">© Day1Day</a></div>
 <nav aria-label="More links"><a href="https://www.instagram.com/pushup.rematch/">Instagram @pushup.rematch ↗</a><a href="/pushup-rematch/en/support/">Help</a><a href="/pushup-rematch/en/privacy/">Privacy</a><a href="/pushup-rematch/en/terms/">Terms</a><a href="/pushup-rematch/en/privacy/#delete-account">Delete account</a></nav></footer>
 </body>
 </html>
