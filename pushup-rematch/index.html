@@ -17,22 +17,44 @@
 <meta property="og:url" content="https://day1jiwon.github.io/pushup-rematch/">
 <link rel="icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
 <link rel="apple-touch-icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
-<link rel="stylesheet" href="/pushup-rematch/sport.css?v=3">
-<script src="/pushup-rematch/sport.js?v=2" defer></script>
+<link rel="stylesheet" href="/pushup-rematch/sport.css?v=4">
+<script src="/pushup-rematch/sport.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로</a>
 <header class="top"><div class="wrap"><a class="brand" href="/pushup-rematch/"><img src="/img/pushup-rematch/rc15/icon.png?v=2" alt="" width="42" height="42"><span>PUSHUP REMATCH</span></a><nav aria-label="사이트 메뉴"><a href="#features">대결</a><a href="#ranks">성장</a><a href="#pro">Pro</a><a href="/pushup-rematch/support/">도움말</a><a class="locale" href="/pushup-rematch/en/" lang="en">EN</a></nav></div></header>
 <main id="main">
-<section class="opening" id="match">
-<picture><source media="(max-width:740px)" srcset="/img/pushup-rematch/rc15/match.webp"><img fetchpriority="high" width="1536" height="1024" src="/img/pushup-rematch/rc15/hero.webp" alt="같은 방에서 과거의 나와 나란히 푸시업하는 지원"></picture>
-<div class="wrap"><div class="lead">
-<h1>과거의 나보다<br><em>한 개 더</em></h1><p>30초 동안 푸시업을 몇 개 할 수 있나요?<br>다음엔 영상 속 나와 겨뤄 보세요.</p><div class="stores"><a class="apple" href="https://apps.apple.com/kr/app/id6841855235">App Store<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h22M15 3l9 9-9 9"/></svg></a><a href="https://play.google.com/store/apps/details?id=com.day1day.day1push">Google Play<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h22M15 3l9 9-9 9"/></svg></a></div>
-<a class="down" href="#film">대결 방법 보기<span aria-hidden="true">↓</span></a>
-</div></div></section>
+<section class="opening" id="match" aria-labelledby="match-title">
+  <div class="wrap">
+    <div class="lead">
+      <div class="event">30초 푸시업 대결</div>
+      <h1 id="match-title">과거의 나보다<br><em>한 개 더</em></h1>
+      <p>카메라가 횟수를 세고 영상을 남겨요.<br>다음엔 영상 속 나와 마지막 1초까지 겨뤄요.</p>
+      <div class="stores"><a class="apple" href="https://apps.apple.com/kr/app/id6841855235">App Store<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h22M15 3l9 9-9 9"/></svg></a><a href="https://play.google.com/store/apps/details?id=com.day1day.day1push">Google Play<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h22M15 3l9 9-9 9"/></svg></a></div>
+    </div>
+    <div class="finish">
+      <picture aria-hidden="true">
+        <source media="(max-width:740px)" srcset="/img/pushup-rematch/rc15/match.webp">
+        <img fetchpriority="high" width="1536" height="1024" src="/img/pushup-rematch/rc15/hero.webp" alt="">
+      </picture>
+      <figure class="replay">
+        <div class="footage">
+          <video id="run" width="720" height="1380" poster="/img/pushup-rematch/rc15/rematch-ko.webp" src="/img/pushup-rematch/rc15/rematch-ko.mp4" preload="none" muted playsinline disablepictureinpicture aria-label="위는 지난 푸시업 영상, 아래는 이번 운동이에요. 마지막 1초에 15회 동점에서 16회로 역전해요."></video>
+        </div>
+        <figcaption>
+          <span>대결 예시</span>
+          <button type="button" class="watch" aria-controls="run" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M6 3L21 12L6 21Z"/><path class="hold" d="M5 4H10V20H5ZM14 4H19V20H14Z"/></svg>
+            <span>역전 보기</span>
+          </button>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 <section class="wrap steps" id="film">
-<div class="step" id="teaser"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_train.webp" alt=""><div><h2>처음엔 혼자</h2><p>양손과 어깨가 보이게 휴대폰을 세워요. 카메라가 횟수를 세요.</p></div></div>
-<div class="step" id="live"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_battle.webp" alt=""><div><h2>다음엔 리매치</h2><p>같은 운동 시간을 고르면 지난번 영상과 나란히 대결해요.</p></div></div>
+<div class="step" id="teaser"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_train.webp" alt=""><div><h2>30초 첫 기록</h2><p>양손과 어깨가 보이게 휴대폰을 세워요. 다음에 대결할 수 있도록 영상을 남겨요.</p></div></div>
+<div class="step" id="live"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_battle.webp" alt=""><div><h2>다음엔 리매치</h2><p>같은 시간을 고르면 지난 영상과 지금 내 모습이 함께 떠요. 남은 시간과 두 점수를 보며 겨뤄요.</p></div></div>
 <div class="step" id="highlight"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_log.webp" alt=""><div><h2>기록에서 다시</h2><p>넘고 싶은 기록에 영상이 남아 있다면 그때의 나와 다시 붙어요.</p></div></div>
 </section>
 <section class="wrap competition" id="features">
@@ -76,19 +98,19 @@
 <div class="programs">
 <article id="road">
 <img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_hundred.webp" alt="">
-<div><h3><span>로드 투 100</span> 한 세트에 100개까지</h3><p>첫 기록에 맞춰 5세트의 횟수와 휴식 시간을 정해 드려요.</p></div>
+<div><h3><span>로드 투 100</span> 한 번에 100개까지</h3><p>첫 기록에 맞춰 다섯 세트를 훈련해요. 마지막엔 목표를 넘겨도 계속 도전해요.</p></div>
 </article>
 <article id="challenge">
 <img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_rhythm.webp" alt="">
-<div><h3><span>3분 챌린지</span> 1.5초에 한 번씩</h3><p>비프음에 맞춰 3분에 도전해요. 정해진 목표 횟수는 없어요.</p></div>
+<div><h3><span>3분 챌린지</span> 1.5초에 한 번씩</h3><p>신호에 맞춰 3분간 도전해요. 1분마다 몇 개씩 했는지 지난 기록과 비교해요.</p></div>
 </article>
 <article id="stats">
 <img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_finish.webp" alt="">
-<div><h3><span>성장 통계</span> 마지막 10초의 차이</h3><p>운동 시간이 같은 두 기록에서 막판 횟수를 비교해요.</p></div>
+<div><h3><span>성장 통계</span> 마지막 10초의 차이</h3><p>운동 시간이 같은 두 기록을 겹쳐 봐요. 막판에 몇 개를 더 했는지 보여요.</p></div>
 </article>
 <article id="log">
 <img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_year.webp" alt="">
-<div><h3><span>성장 일지</span> 한 해를 한 장에</h3><p>월간 최고 기록과 올해의 운동일을 카드로 공유해요.</p></div>
+<div><h3><span>성장 일지</span> 내 기록을 한 장에</h3><p>첫 승리와 최고 기록을 모아 봐요. 월간 하이라이트와 올해의 결산을 카드로 공유해요.</p></div>
 </article>
 </div>
 <div class="terms"><p>시간 훈련과 세트 훈련, 친구 대결과 개발자 도전은 무료예요.</p><a href="/pushup-rematch/terms/#topic9">Pro 월간 및 연간 구독 안내 <span aria-hidden="true">→</span></a></div>

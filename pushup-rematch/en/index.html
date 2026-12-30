@@ -17,22 +17,44 @@
 <meta property="og:url" content="https://day1jiwon.github.io/pushup-rematch/en/">
 <link rel="icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
 <link rel="apple-touch-icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
-<link rel="stylesheet" href="/pushup-rematch/sport.css?v=3">
-<script src="/pushup-rematch/sport.js?v=2" defer></script>
+<link rel="stylesheet" href="/pushup-rematch/sport.css?v=4">
+<script src="/pushup-rematch/sport.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><a class="brand" href="/pushup-rematch/en/"><img src="/img/pushup-rematch/rc15/icon.png?v=2" alt="" width="42" height="42"><span>PUSHUP REMATCH</span></a><nav aria-label="Main navigation"><a href="#features">Match</a><a href="#ranks">Progress</a><a href="#pro">Pro</a><a href="/pushup-rematch/en/support/">Support</a><a class="locale" href="/pushup-rematch/" lang="ko">한국어</a></nav></div></header>
 <main id="main">
-<section class="opening" id="match">
-<picture><source media="(max-width:740px)" srcset="/img/pushup-rematch/rc15/match.webp"><img fetchpriority="high" width="1536" height="1024" src="/img/pushup-rematch/rc15/hero.webp" alt="Jiwon races his past self in his apartment"></picture>
-<div class="wrap"><div class="lead">
-<h1>RACE YOUR<br><em>PAST SELF</em></h1><p>How many push-ups can you do in 30&nbsp;seconds? Try to beat your own replay next time.</p><div class="stores"><a class="apple" href="https://apps.apple.com/app/id6841855235">App Store<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h22M15 3l9 9-9 9"/></svg></a><a href="https://play.google.com/store/apps/details?id=com.day1day.day1push">Google Play<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h22M15 3l9 9-9 9"/></svg></a></div>
-<a class="down" href="#film">See how it works<span aria-hidden="true">↓</span></a>
-</div></div></section>
+<section class="opening" id="match" aria-labelledby="match-title">
+  <div class="wrap">
+    <div class="lead">
+      <div class="event">30-SECOND PUSH-UP MATCH</div>
+      <h1 id="match-title">RACE YOUR<br><em>PAST SELF</em></h1>
+      <p>Your camera counts your reps. Race your own replay to the final second.</p>
+      <div class="stores"><a class="apple" href="https://apps.apple.com/app/id6841855235">App Store<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h22M15 3l9 9-9 9"/></svg></a><a href="https://play.google.com/store/apps/details?id=com.day1day.day1push">Google Play<svg viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h22M15 3l9 9-9 9"/></svg></a></div>
+    </div>
+    <div class="finish">
+      <picture aria-hidden="true">
+        <source media="(max-width:740px)" srcset="/img/pushup-rematch/rc15/match.webp">
+        <img fetchpriority="high" width="1536" height="1024" src="/img/pushup-rematch/rc15/hero.webp" alt="">
+      </picture>
+      <figure class="replay">
+        <div class="footage">
+          <video id="run" width="720" height="1380" poster="/img/pushup-rematch/rc15/rematch-en.webp" src="/img/pushup-rematch/rc15/rematch-en.mp4" preload="none" muted playsinline disablepictureinpicture aria-label="The top video shows your last workout. The bottom shows your current set. Tied at 15, you win with a 16th rep in the last second."></video>
+        </div>
+        <figcaption>
+          <span>Match demo</span>
+          <button type="button" class="watch" aria-controls="run" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M6 3L21 12L6 21Z"/><path class="hold" d="M5 4H10V20H5ZM14 4H19V20H14Z"/></svg>
+            <span>Play</span>
+          </button>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 <section class="wrap steps" id="film">
-<div class="step" id="teaser"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_train.webp" alt=""><div><h2>First, train solo</h2><p>Keep your hands and shoulders in view. Your camera counts the reps.</p></div></div>
-<div class="step" id="live"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_battle.webp" alt=""><div><h2>Race your replay</h2><p>Choose the same duration to go head-to-head with your saved video.</p></div></div>
+<div class="step" id="teaser"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_train.webp" alt=""><div><h2>Record your first set</h2><p>Prop up your phone with both hands and shoulders in view. Save the video for your next match.</p></div></div>
+<div class="step" id="live"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_battle.webp" alt=""><div><h2>Race your replay</h2><p>Pick the same duration. Watch both scores change as you race the video of your last set.</p></div></div>
 <div class="step" id="highlight"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/tab_log.webp" alt=""><div><h2>Choose a replay</h2><p>Pick a timed record with a saved video and try to beat it.</p></div></div>
 </section>
 <section class="wrap competition" id="features">
@@ -76,19 +98,19 @@
 <div class="programs">
 <article id="road">
 <img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_hundred.webp" alt="">
-<div><h3><span>Road to 100</span> 100 reps in one set</h3><p>Get five sets and rest times tailored to your first test.</p></div>
+<div><h3><span>Road to 100</span> 100 reps in one set</h3><p>Your first test sets the targets for five sets. On the last one, keep going past your target.</p></div>
 </article>
 <article id="challenge">
 <img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_rhythm.webp" alt="">
-<div><h3><span>3-minute challenge</span> One rep per beat</h3><p>Follow a beep every 1.5 seconds for three minutes. No rep target.</p></div>
+<div><h3><span>3-minute challenge</span> One rep per beat</h3><p>Follow the beep every 1.5 seconds. Compare your reps minute by minute with your last attempt.</p></div>
 </article>
 <article id="stats">
 <img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_finish.webp" alt="">
-<div><h3><span>Progress stats</span> Your last 10 seconds</h3><p>Compare your final reps across two workouts of the same length.</p></div>
+<div><h3><span>Progress stats</span> Your last 10 seconds</h3><p>Compare two workouts of the same length. See how many extra reps you squeezed in at the end.</p></div>
 </article>
 <article id="log">
 <img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_year.webp" alt="">
-<div><h3><span>Growth journal</span> A year in one card</h3><p>Share your monthly bests and your year in review.</p></div>
+<div><h3><span>Growth journal</span> A record worth keeping</h3><p>Relive first wins and personal bests. Share your monthly highlights and your year in review.</p></div>
 </article>
 </div>
 <div class="terms"><p>Timed workouts, sets, friend matches and developer challenges are free.</p><a href="/pushup-rematch/en/terms/#topic9">Monthly and annual Pro plans <span aria-hidden="true">→</span></a></div>
