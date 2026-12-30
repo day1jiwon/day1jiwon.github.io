@@ -2,6 +2,7 @@
 const ko=document.documentElement.lang==="ko";
 const range=document.getElementById("reps");
 const bands=Array.from(document.querySelectorAll("[data-goal]"));
+const jump=document.querySelector(".rank-jump");
 function preview(){
   const reps=range.valueAsNumber;
   const n=bands.filter(b=>Number(b.dataset.goal)<=reps).length-1;
@@ -11,10 +12,20 @@ function preview(){
   range.setAttribute("aria-valuetext",unit);
   const next=bands[n+1];
   const gap=next?Number(next.dataset.goal)-reps:0;
+  range.style.setProperty("--bar",100*(reps-range.min)/(range.max-range.min)+"%");
+  if(jump){
+    jump.hidden=false;
+    jump.querySelector("span").textContent=next?(ko?"다음 등급":"Next rank"):(ko?"처음부터":"Start over");
+  }
   const rank=next?.querySelector("h3").textContent;
   document.getElementById("nextRank").textContent=!next?(ko?"가장 높은 등급이에요":"Top rank reached"):ko?rank+"까지 "+gap+"회":gap+(gap===1?" rep to ":" reps to ")+rank;
 }
 range.addEventListener("input",preview);
+jump?.addEventListener("click",()=>{
+  const target=bands.find(b=>Number(b.dataset.goal)>range.valueAsNumber)??bands[0];
+  range.value=target.dataset.goal;
+  preview();
+});
 preview();
 const buttons=document.querySelectorAll(".filters button");
 const views=document.querySelectorAll(".places figure");
@@ -59,4 +70,24 @@ if(demo && watch){
       else if(automatic && !document.hidden)start();
     },{threshold:.5}).observe(demo);
   }
+}
+
+// 원본 화면은 링크로도 열 수 있다. 확대 창이 있는 브라우저에서는 현재 위치를 지킨다.
+const zoom=document.querySelector(".zoom");
+if(zoom?.showModal){
+  const pane=zoom.querySelector("div");
+  for(const anchor of document.querySelectorAll(".shot")){
+    anchor.setAttribute("aria-haspopup","dialog");
+    anchor.addEventListener("click",event=>{
+      if(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)return;
+      event.preventDefault();
+      const image=anchor.querySelector(".screen").cloneNode();
+      image.loading="eager";
+      pane.replaceChildren(image);
+      zoom.showModal();
+    });
+  }
+  zoom.addEventListener("click",event=>{
+    if(event.target===zoom)zoom.close();
+  });
 }

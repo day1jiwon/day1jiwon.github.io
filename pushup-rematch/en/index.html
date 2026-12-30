@@ -17,8 +17,8 @@
 <meta property="og:url" content="https://day1jiwon.github.io/pushup-rematch/en/">
 <link rel="icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
 <link rel="apple-touch-icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
-<link rel="stylesheet" href="/pushup-rematch/sport.css?v=4">
-<script src="/pushup-rematch/sport.js?v=3" defer></script>
+<link rel="stylesheet" href="/pushup-rematch/sport.css?v=5">
+<script src="/pushup-rematch/sport.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -67,17 +67,23 @@
 </article>
 <article id="developer"><div id="highlights"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/dev.webp" alt="Jiwon, the developer, adjusting his wrist wrap"><img loading="lazy" class="crown" src="/img/pushup-rematch/rc15/medal_0.webp" alt="The first-win Crown Medal"></div>
 <h3>Beat the developer</h3>
-<p>My first challenge is 31 push-ups in 30 seconds. Do 32 to beat me. Keep the Developer Slayer title and Crown Medal after your first win. Check the app for the latest time limit and score.</p></article>
+<p>My first challenge is 31 push-ups in 30 seconds. Race my replay and hit 32 to win the Crown Medal and a special title. Check the app for the next challenge.</p></article>
 </div>
+<aside class="identity" aria-labelledby="profile-title">
+<figure class="showcase"><img loading="lazy" decoding="async" width="960" height="2080" src="/img/pushup-rematch/rc15/screen-profile-en.webp" alt="Example friend profile with Han River Night, the Developer Slayer title and Fighter parallettes"></figure>
+<div><p class="note">What your friends see</p>
+<h3 id="profile-title">Developer Slayer</h3>
+<p>Beat the developer to earn this title. Show it off with your highest-ranked parallettes against the backdrop of your favorite arena.</p></div>
+</aside>
 </section>
 <section id="ranks" class="rank"><div class="wrap split">
 <div><p class="note">30-second best</p>
 <h2>How many<br>can you do?</h2>
-<p>Your level grows with each day you train. Set a new 30-second best to earn higher-ranked parallettes.</p>
+<p>Your best 30-second score determines your parallettes. Move the slider to see every rank from Rookie to Legend.</p>
 <div class="control"><label for="reps">Preview your rank</label>
 <output for="reps" id="replabel">15 reps</output></div>
 <input type="range" min="1" max="50" value="15" id="reps">
-<p id="nextRank" aria-live="polite">3 reps to Elite</p>
+<div class="rank-step"><p id="nextRank" aria-live="polite">3 reps to Elite</p><button class="rank-jump" type="button" hidden><span>Next rank</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
 </div>
 <figure class="gear" aria-live="polite">
 <div data-goal="1" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_0.webp?v=3" alt=""><h3>Rookie</h3></div><div data-goal="6" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_1.webp?v=3" alt=""><h3>Challenger</h3></div><div data-goal="12" ><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_2.webp?v=3" alt=""><h3>Fighter</h3></div><div data-goal="18" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_3.webp?v=3" alt=""><h3>Elite</h3></div><div data-goal="24" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_4.webp?v=3" alt=""><h3>Master</h3></div><div data-goal="30" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_5.webp?v=3" alt=""><h3>Grandmaster</h3></div><div data-goal="36" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_6.webp?v=3" alt=""><h3>Legend</h3></div>
@@ -89,7 +95,7 @@
 <div id="ranking">
 <p class="note">Arenas and rankings</p>
 <h2>Your next match<br>Your arena</h2>
-<p>At level 4, choose a new arena in Customize profile. Equip it to change the scoreboard, scoring effects and sounds.</p>
+<p>Each day you train brings you closer to the next level. Pick an arena at levels 4, 7 and 12 to change your scoreboard and scoring effects.</p>
 <p>Weekly bests are compared over the same duration. Total reps and training days reward consistency. You can change your visibility in Settings.</p>
 </div></section>
 <section class="pro" id="pro" aria-labelledby="pro-title"><div class="wrap">
@@ -97,22 +103,35 @@
 <h2 id="pro-title">How do you get one more rep?</h2>
 <div class="programs">
 <article id="road">
-<img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_hundred.webp" alt="">
+<a class="shot" href="/img/pushup-rematch/rc15/screen-road-en.webp" aria-label="Road to 100, four extra reps in the fifth set, enlarge image">
+  <img loading="lazy" decoding="async" class="art" width="820" height="820" src="/img/pushup-rematch/rc15/pro_hundred.webp" alt="">
+  <img loading="lazy" decoding="async" class="screen" width="640" height="1387" src="/img/pushup-rematch/rc15/screen-road-en.webp" alt="Road to 100, four extra reps in the fifth set"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+</a>
 <div><h3><span>Road to 100</span> 100 reps in one set</h3><p>Your first test sets the targets for five sets. On the last one, keep going past your target.</p></div>
 </article>
 <article id="challenge">
-<img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_rhythm.webp" alt="">
+<a class="shot" href="/img/pushup-rematch/rc15/screen-final-en.webp" aria-label="The final 10 seconds of the 3-minute challenge, enlarge image">
+  <img loading="lazy" decoding="async" class="art" width="820" height="820" src="/img/pushup-rematch/rc15/pro_rhythm.webp" alt="">
+  <img loading="lazy" decoding="async" class="screen" width="640" height="1387" src="/img/pushup-rematch/rc15/screen-final-en.webp" alt="The final 10 seconds of the 3-minute challenge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+</a>
 <div><h3><span>3-minute challenge</span> One rep per beat</h3><p>Follow the beep every 1.5 seconds. Compare your reps minute by minute with your last attempt.</p></div>
 </article>
 <article id="stats">
-<img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_finish.webp" alt="">
-<div><h3><span>Progress stats</span> Your last 10 seconds</h3><p>Compare two workouts of the same length. See how many extra reps you squeezed in at the end.</p></div>
+<a class="shot" href="/img/pushup-rematch/rc15/screen-stats-en.webp" aria-label="Reps by workout and the change from last month, enlarge image">
+  <img loading="lazy" decoding="async" class="art" width="820" height="820" src="/img/pushup-rematch/rc15/pro_finish.webp" alt="">
+  <img loading="lazy" decoding="async" class="screen" width="640" height="1387" src="/img/pushup-rematch/rc15/screen-stats-en.webp" alt="Reps by workout and the change from last month"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+</a>
+<div><h3><span>Progress stats</span> Month by month</h3><p>Compare monthly totals by workout. Look closer to see how you finished in the last 10 seconds.</p></div>
 </article>
 <article id="log">
-<img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_year.webp" alt="">
-<div><h3><span>Growth journal</span> A record worth keeping</h3><p>Relive first wins and personal bests. Share your monthly highlights and your year in review.</p></div>
+<a class="shot" href="/img/pushup-rematch/rc15/screen-monthly-en.webp" aria-label="Monthly highlights card with a 30-second best and training days, enlarge image">
+  <img loading="lazy" decoding="async" class="art" width="820" height="820" src="/img/pushup-rematch/rc15/pro_year.webp" alt="">
+  <img loading="lazy" decoding="async" class="screen" width="640" height="1389" src="/img/pushup-rematch/rc15/screen-monthly-en.webp" alt="Monthly highlights card with a 30-second best and training days"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+</a>
+<div><h3><span>Growth journal</span> Your highlight card</h3><p>Relive first wins and personal bests. Share your monthly highlights and your year in review.</p></div>
 </article>
 </div>
+<dialog class="zoom" aria-label="Pro screen preview"><form method="dialog"><button type="submit" aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><div></div></dialog>
 <div class="terms"><p>Timed workouts, sets, friend matches and developer challenges are free.</p><a href="/pushup-rematch/en/terms/#topic9">Monthly and annual Pro plans <span aria-hidden="true">→</span></a></div>
 </div></section>
 <section class="wrap split bio" id="story"><div>

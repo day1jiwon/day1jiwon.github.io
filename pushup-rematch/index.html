@@ -17,8 +17,8 @@
 <meta property="og:url" content="https://day1jiwon.github.io/pushup-rematch/">
 <link rel="icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
 <link rel="apple-touch-icon" href="/img/pushup-rematch/rc15/icon.png?v=2">
-<link rel="stylesheet" href="/pushup-rematch/sport.css?v=4">
-<script src="/pushup-rematch/sport.js?v=3" defer></script>
+<link rel="stylesheet" href="/pushup-rematch/sport.css?v=5">
+<script src="/pushup-rematch/sport.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로</a>
@@ -63,21 +63,27 @@
 <div class="duo">
 <article id="friends"><div id="friend"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/friend.webp" alt="주먹을 맞대는 두 친구"></div>
 <h3>친구와 30초 대결</h3>
-<p>코드로 친구가 되면 친구가 올린 30초 영상과 겨뤄 보세요. 대표 영상은 친구끼리만 소리 없이 봐요. 전송된 결과는 두 사람의 전적에 쌓여요.</p>
+<p>코드로 친구를 추가하고 30초 영상과 겨뤄요. 친구끼리만 볼 수 있는 무음 영상이에요. 결과를 보내면 두 사람의 전적에 남아요.</p>
 </article>
 <article id="developer"><div id="highlights"><img loading="lazy" class="" src="/img/pushup-rematch/rc15/dev.webp" alt="손목 밴드를 감는 개발자 지원"><img loading="lazy" class="crown" src="/img/pushup-rematch/rc15/medal_0.webp" alt="첫 승리로 받는 왕관 메달"></div>
 <h3>개발자를 이겨라</h3>
-<p>제 첫 기록은 30초에 31회예요. 32회 이상 하면 승리예요. 첫 승리로 얻은 ‘개발자를 이긴 자’ 칭호와 왕관 메달은 계속 남아요. 다음 도전 시간과 기록은 앱에서 확인하세요.</p></article>
+<p>첫 도전은 30초에 31회예요. 제 영상과 겨뤄 32회 이상 하면 왕관 메달과 특별 칭호를 받아요. 다음 도전은 앱에서 확인하세요.</p></article>
 </div>
+<aside class="identity" aria-labelledby="profile-title">
+<figure class="showcase"><img loading="lazy" decoding="async" width="960" height="2080" src="/img/pushup-rematch/rc15/screen-profile-ko.webp" alt="한강의 밤 경기장과 ‘개발자를 이긴 자’ 칭호, 파이터 플란체바를 갖춘 친구 프로필 예시"></figure>
+<div><p class="note">친구에게 보이는 내 프로필</p>
+<h3 id="profile-title">개발자를 이긴 자</h3>
+<p>개발자에게 이기면 얻는 칭호예요. 내가 고른 경기장에 대표 칭호와 플란체바 등급도 함께 보여요.</p></div>
+</aside>
 </section>
 <section id="ranks" class="rank"><div class="wrap split">
 <div><p class="note">30초 최고 기록</p>
 <h2>몇 개까지<br>할 수 있나요?</h2>
-<p>운동한 날이 쌓이면 레벨이 올라요. 30초 최고 기록을 경신하면 더 높은 등급의 플란체바를 얻을 수 있어요.</p>
+<p>30초 최고 기록으로 플란체바 등급이 정해져요. 횟수를 바꿔서 루키부터 레전드까지 살펴보세요.</p>
 <div class="control"><label for="reps">내 등급 미리 보기</label>
 <output for="reps" id="replabel">15회</output></div>
 <input type="range" min="1" max="50" value="15" id="reps">
-<p id="nextRank" aria-live="polite">엘리트까지 3회</p>
+<div class="rank-step"><p id="nextRank" aria-live="polite">엘리트까지 3회</p><button class="rank-jump" type="button" hidden><span>다음 등급</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
 </div>
 <figure class="gear" aria-live="polite">
 <div data-goal="1" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_0.webp?v=3" alt=""><h3>루키</h3></div><div data-goal="6" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_1.webp?v=3" alt=""><h3>챌린저</h3></div><div data-goal="12" ><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_2.webp?v=3" alt=""><h3>파이터</h3></div><div data-goal="18" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_3.webp?v=3" alt=""><h3>엘리트</h3></div><div data-goal="24" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_4.webp?v=3" alt=""><h3>마스터</h3></div><div data-goal="30" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_5.webp?v=3" alt=""><h3>그랜드마스터</h3></div><div data-goal="36" hidden><img loading="lazy" width="362" height="362" src="/img/pushup-rematch/rc15/bar_6.webp?v=3" alt=""><h3>레전드</h3></div>
@@ -89,30 +95,43 @@
 <div id="ranking">
 <p class="note">경기장과 순위</p>
 <h2>내 경기장에서<br>다시 한 판</h2>
-<p>레벨 4부터 ‘프로필 꾸미기’에서 새 경기장을 고를 수 있어요. 장착하면 점수판과 득점 효과, 소리가 달라져요.</p>
-<p>이번 주 최고 기록은 같은 시간끼리 비교해요. 누적 횟수와 운동일 순위에서는 꾸준히 쌓은 기록을 볼 수 있어요. 공개 범위는 설정에서 바꿀 수 있어요.</p>
+<p>운동한 날이 쌓이면 레벨이 올라요. 레벨 4, 7, 12에 경기장을 하나씩 골라요. 경기장마다 점수판과 득점 효과가 달라요.</p>
+<p>이번 주 최고 기록은 같은 시간끼리 겨뤄요. 누적 횟수와 운동일 순위도 있어요. 공개 범위는 설정에서 바꿀 수 있어요.</p>
 </div></section>
 <section class="pro" id="pro" aria-labelledby="pro-title"><div class="wrap">
 <p class="note">PUSHUP REMATCH <strong>PRO</strong></p>
 <h2 id="pro-title">한 개 더 하려면?</h2>
 <div class="programs">
 <article id="road">
-<img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_hundred.webp" alt="">
+<a class="shot" href="/img/pushup-rematch/rc15/screen-road-ko.webp" aria-label="5세트에서 목표보다 4회 더 한 로드 투 100 크게 보기">
+  <img loading="lazy" decoding="async" class="art" width="820" height="820" src="/img/pushup-rematch/rc15/pro_hundred.webp" alt="">
+  <img loading="lazy" decoding="async" class="screen" width="640" height="1387" src="/img/pushup-rematch/rc15/screen-road-ko.webp" alt="5세트에서 목표보다 4회 더 한 로드 투 100"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+</a>
 <div><h3><span>로드 투 100</span> 한 번에 100개까지</h3><p>첫 기록에 맞춰 다섯 세트를 훈련해요. 마지막엔 목표를 넘겨도 계속 도전해요.</p></div>
 </article>
 <article id="challenge">
-<img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_rhythm.webp" alt="">
-<div><h3><span>3분 챌린지</span> 1.5초에 한 번씩</h3><p>신호에 맞춰 3분간 도전해요. 1분마다 몇 개씩 했는지 지난 기록과 비교해요.</p></div>
+<a class="shot" href="/img/pushup-rematch/rc15/screen-final-ko.webp" aria-label="마지막 10초를 남긴 3분 챌린지 크게 보기">
+  <img loading="lazy" decoding="async" class="art" width="820" height="820" src="/img/pushup-rematch/rc15/pro_rhythm.webp" alt="">
+  <img loading="lazy" decoding="async" class="screen" width="640" height="1387" src="/img/pushup-rematch/rc15/screen-final-ko.webp" alt="마지막 10초를 남긴 3분 챌린지"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+</a>
+<div><h3><span>3분 챌린지</span> 1.5초에 한 번씩</h3><p>박자를 지키며 3분에 도전해요. 1분씩 나눠 지난 기록과 비교해요.</p></div>
 </article>
 <article id="stats">
-<img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_finish.webp" alt="">
-<div><h3><span>성장 통계</span> 마지막 10초의 차이</h3><p>운동 시간이 같은 두 기록을 겹쳐 봐요. 막판에 몇 개를 더 했는지 보여요.</p></div>
+<a class="shot" href="/img/pushup-rematch/rc15/screen-stats-ko.webp" aria-label="종목별로 이번 달 운동량과 지난달 차이를 보여 주는 성장 통계 크게 보기">
+  <img loading="lazy" decoding="async" class="art" width="820" height="820" src="/img/pushup-rematch/rc15/pro_finish.webp" alt="">
+  <img loading="lazy" decoding="async" class="screen" width="640" height="1387" src="/img/pushup-rematch/rc15/screen-stats-ko.webp" alt="종목별로 이번 달 운동량과 지난달 차이를 보여 주는 성장 통계"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+</a>
+<div><h3><span>성장 통계</span> 지난달과 비교하기</h3><p>종목별 운동량을 보고 시간 훈련의 마지막 10초를 비교해요.</p></div>
 </article>
 <article id="log">
-<img loading="lazy" decoding="async" width="820" height="820" src="/img/pushup-rematch/rc15/pro_year.webp" alt="">
-<div><h3><span>성장 일지</span> 내 기록을 한 장에</h3><p>첫 승리와 최고 기록을 모아 봐요. 월간 하이라이트와 올해의 결산을 카드로 공유해요.</p></div>
+<a class="shot" href="/img/pushup-rematch/rc15/screen-monthly-ko.webp" aria-label="30초 최고 기록과 운동일을 담은 월간 하이라이트 공유 카드 크게 보기">
+  <img loading="lazy" decoding="async" class="art" width="820" height="820" src="/img/pushup-rematch/rc15/pro_year.webp" alt="">
+  <img loading="lazy" decoding="async" class="screen" width="640" height="1389" src="/img/pushup-rematch/rc15/screen-monthly-ko.webp" alt="30초 최고 기록과 운동일을 담은 월간 하이라이트 공유 카드"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>
+</a>
+<div><h3><span>성장 일지</span> 내 기록을 한 장에</h3><p>첫 승리와 최고 기록을 모아요. 이달의 하이라이트와 올해의 결산을 공유해요.</p></div>
 </article>
 </div>
+<dialog class="zoom" aria-label="Pro 화면 예시"><form method="dialog"><button type="submit" aria-label="닫기" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><div></div></dialog>
 <div class="terms"><p>시간 훈련과 세트 훈련, 친구 대결과 개발자 도전은 무료예요.</p><a href="/pushup-rematch/terms/#topic9">Pro 월간 및 연간 구독 안내 <span aria-hidden="true">→</span></a></div>
 </div></section>
 <section class="wrap split bio" id="story"><div>
